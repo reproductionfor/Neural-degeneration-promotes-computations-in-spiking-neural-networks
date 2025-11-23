@@ -1,2 +1,1 @@
-# Neural-degeneration-promotes-computations-in-spiking-neural-networks
-These codes will come soon.
+The code associated with this study will be made publicly available upon publication.
